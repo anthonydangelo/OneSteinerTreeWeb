@@ -1,8 +1,13 @@
 # OneSteinerTreeWeb
 
-I built this interactive web page to help me do research into the
-_1-Steiner tree_ problem (briefly outlined below).
-This web page, run on your own computer, is a front end for the following two coding projects:
+I built this interactive web page during my PhD as a research tool for the _1-Steiner tree_ problem (briefly
+outlined below). With it, I computed exact solutions for point sets I chose and compared them with the order-*k*
+Voronoi diagrams of the same points, looking for structure in optimal Steiner points that could lead to a faster
+algorithm (the [Context](https://github.com/anthonydangelo/OneSteinerTreeProblem#context) section of
+OneSteinerTreeProblem's README says where that led). In 2026 I brought the page back so that anyone can run it on
+their own computer.
+
+The page is a front end for two other projects of mine, each in its own repository:
 
 - [OneSteinerTreeProblem](https://github.com/anthonydangelo/OneSteinerTreeProblem) computes a 1-Steiner tree
   with an implementation of the Georgakopoulos–Papadimitriou algorithm.
