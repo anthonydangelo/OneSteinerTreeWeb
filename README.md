@@ -44,7 +44,7 @@ MST in purple, and the OODC faces that produced P7 in red.*
 - [The server](#the-server)
 - [Troubleshooting](#troubleshooting)
 - [Acknowledgements](#acknowledgements)
-- [Licence](#licence)
+- [License](#license)
 
 ## Requirements
 
@@ -367,7 +367,7 @@ and stops it. It needs the two programs (under their release or plain names) and
 ## Acknowledgements
 
 The page uses [GeoGebra](https://www.geogebra.org), loaded from GeoGebra's servers. GeoGebra is free for
-non-commercial use under its own [licence](https://www.geogebra.org/license); this repository doesn't include
+non-commercial use under its own [license](https://www.geogebra.org/license); this repository doesn't include
 it.
 
 The first version of the page (2018) is my own. The 2026 work was done with help from Claude (Anthropic).
@@ -376,11 +376,11 @@ README; it also tested its changes with scripts of its own, which aren't include
 made the design decisions, and tested the page in the browser. I reviewed the early changes closely, but not
 all of the later ones.
 
-## Licence
+## License
 
 This project is licensed under the **GNU General Public License v3.0 or later** (see [LICENSE](LICENSE)). This
 software is provided "as is", without warranty of any kind; see the LICENSE file for details.
 
 The two programs it runs are separate projects, also licensed under the GPL v3 or later. GeoGebra isn't covered
-by this licence: the page loads it from GeoGebra's servers, under GeoGebra's own licence (see
+by this license: the page loads it from GeoGebra's servers, under GeoGebra's own license (see
 [Acknowledgements](#acknowledgements)).
