@@ -32,8 +32,9 @@ Tree Problem. *Journal of Algorithms*, 8(1), 122–130.
 the MST of the input points in purple, and the OODC faces that produced P7 highlighted in red; the list of points on
 the left, and the colour legend below the drawing](images/screenshot.png)
 
-*Figure 1: the 1-Steiner tree of six points. The best Steiner point P7 and its tree are in yellow, the input points'
-MST in purple, and the OODC faces that produced P7 in red.*
+*Figure 1: the 1-Steiner tree of six points, computed by [OneSteinerTreeProblem](https://github.com/anthonydangelo/OneSteinerTreeProblem). The best
+Steiner point P7 and its tree are in yellow, the input points' MST in purple, and the OODC faces that produced P7 in
+red. Made with [GeoGebra®](https://www.geogebra.org) (© GeoGebra GmbH).*
 
 ## Contents
 
@@ -233,8 +234,8 @@ The black row separates the candidates whose tree is shorter than the input poin
 ![The order-3 Voronoi diagram of the six input points of Figure 1, drawn in green with its vertices, and the input
 points P1 to P6; the Steiner point and the trees are hidden](images/voronoi.png)
 
-*Figure 3: the order-3 Voronoi diagram of the six points of Figure 1. Within each region, the three nearest input
-points are the same.*
+*Figure 3: the order-3 Voronoi diagram of the six points of Figure 1, computed by [OrderKVoronoiD](https://github.com/anthonydangelo/OrderKVoronoiD).
+Within each region, the three nearest input points are the same. Made with [GeoGebra®](https://www.geogebra.org) (© GeoGebra GmbH).*
 
 - Enter an order and press "Get Voronoi Diagram". It always uses the whole list. With *n* points, the order can
   be 1 to *n* - 1 (order *n* and up is the whole plane).
