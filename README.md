@@ -225,6 +225,12 @@ The black row separates the candidates whose tree is shorter than the input poin
 
 ### Voronoi diagrams
 
+![The order-3 Voronoi diagram of the six input points of Figure 1, drawn in green with its vertices, and the input
+points P1 to P6; the Steiner point and the trees are hidden](images/voronoi.png)
+
+*Figure 3: the order-3 Voronoi diagram of the six points of Figure 1. Within each region, the three nearest input
+points are the same.*
+
 - Enter an order and press "Get Voronoi Diagram". It always uses the whole list. With *n* points, the order can
   be 1 to *n* - 1 (order *n* and up is the whole plane).
 - "Show diagram" shows or hides the diagram for the order in the "Order" box, once it's been computed.
