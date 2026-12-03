@@ -27,8 +27,8 @@ Tree Problem. *Journal of Algorithms*, 8(1), 122–130.
 the MST of the input points in purple, and the OODC faces that produced P7 highlighted in red; the list of points on
 the left, and the colour legend below the drawing](images/screenshot.png)
 
-*The 1-Steiner tree of six points: the best Steiner point P7 and its tree (yellow), the input points' MST
-(purple), and the OODC faces that produced P7 (red).*
+*Figure 1: the 1-Steiner tree of six points. The best Steiner point P7 and its tree are in yellow, the input points'
+MST in purple, and the OODC faces that produced P7 in red.*
 
 ## Contents
 
@@ -177,6 +177,14 @@ The non-graphical results appear under the drawing. The line under each button s
   up at the top right.
 
 ### Reading the results
+
+![The results under the drawing for the six points in Figure 1: the MST length and the show/hide boxes,
+then the Steiner point table on the left (P7 first, with its Visible, Show Tree and Show Faces boxes ticked, and the
+black row after P18) and the OODC table on the right, with the faces that produced P7 ticked under Face](images/tables.png)
+
+*Figure 2: the results tables for the six points of Figure 1. With P7's "Show Faces" ticked, the faces whose input
+points include its "Geom Median for" set (P1, P2, P3, P4) are highlighted, and ticked under "Face" in the OODC table.
+The black row separates the candidates whose tree is shorter than the input points' MST (36.24648) from the rest.*
 
 - **The Steiner point table** lists the candidate points, ordered by increasing Steiner tree length.
   The best Steiner point and its tree are shown after the computation.
