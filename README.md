@@ -23,6 +23,13 @@ A small Python server (`server.py`) runs the programs for the page.
 **Reference:** Georgakopoulos & Papadimitriou (1987). The 1-Steiner
 Tree Problem. *Journal of Algorithms*, 8(1), 122–130.
 
+![The page after a computation with six input points, P1 to P6: the best Steiner point, P7, and its tree in yellow,
+the MST of the input points in purple, and the OODC faces that produced P7 highlighted in red; the list of points on
+the left, and the colour legend below the drawing](images/screenshot.png)
+
+*The 1-Steiner tree of six points: the best Steiner point P7 and its tree (yellow), the input points' MST
+(purple), and the OODC faces that produced P7 (red).*
+
 ## Contents
 
 - [Requirements](#requirements)
@@ -79,8 +86,9 @@ If you built the programs yourself, put them next to `server.py` under their pla
 2. Choose the _Point_ tool in GeoGebra's toolbar and click three empty spots in the drawing. Each new point joins
    the list (a note at the top of the list says so), and the number of points follows the list: 6.
 3. In step 2 on the page, press **Compute 1 Steiner Tree**. The page is covered while the program runs, then:
-   - the drawing is cleared and redrawn: the input points (now named P1 to P6), the best Steiner point and its
-     tree, and the MST of P1–P6 are shown in the drawing;
+   - the drawing is cleared and redrawn: the input points (now named P1 to P6), the best Steiner point (in
+     yellow; the candidate Steiner points are named after the input points, so it's P7 or later) and its tree,
+     and the MST of P1–P6 are shown in the drawing;
    - under the drawing, the first table lists every candidate Steiner point, ordered by increasing tree length,
      and the second table lists the OODC faces (the tables are described in more detail below).
 4. **Show original MST** is ticked by default so you can compare the input points' own tree (i.e., the MST of $P$) with
