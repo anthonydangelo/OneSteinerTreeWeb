@@ -7,7 +7,7 @@ This web page, run on your own computer, is a front end for the following two co
 - [OneSteinerTreeProblem](https://github.com/anthonydangelo/OneSteinerTreeProblem) computes a 1-Steiner tree
   with an implementation of the Georgakopoulos–Papadimitriou algorithm.
   Given an input point set ***P***, the program computes a single extra point ***s*** (a Steiner point)
-  such that the minimum spanning tree (MST) of $P \cup \{s\}$ is as short as
+  such that the minimum spanning tree (MST) of ***P*** ∪ {***s***} is as short as
   possible. The program can also output every candidate Steiner point,
   as well as the Overlaid Oriented Dirichlet Cell arrangement
   (OODC, also known as the Overlaid Oriented Voronoi Diagram) that produced these Steiner points.
@@ -91,11 +91,11 @@ If you built the programs yourself, put them next to `server.py` under their pla
      and the MST of P1–P6 are shown in the drawing;
    - under the drawing, the first table lists every candidate Steiner point, ordered by increasing tree length,
      and the second table lists the OODC faces (the tables are described in more detail below).
-4. **Show original MST** is ticked by default so you can compare the input points' own tree (i.e., the MST of $P$) with
-   the best Steiner tree. The length of the MST of $P$ is
+4. **Show original MST** is ticked by default so you can compare the input points' own tree (i.e., the MST of *P*) with
+   the best Steiner tree. The length of the MST of *P* is
    shown above the tables; each candidate's tree length is in the table's "MST Length" column.
    When we refer to the length of the MST in the context of a Steiner point *s*, we mean the length of
-   the MST of the set $P \cup \{s\}$. For a Steiner point *s*, we may also call this MST the Steiner tree.
+   the MST of the set *P* ∪ {*s*}. For a Steiner point *s*, we may also call this MST the Steiner tree.
 5. In the Steiner point table, the first row is the best solution.
    Each candidate Steiner point is the geometric median of 3 or 4 of the input points that define a face of
    the OODC, though several faces may produce the same subset.
