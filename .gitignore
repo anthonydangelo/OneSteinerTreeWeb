@@ -1,0 +1,10 @@
+# The two programs the server runs: downloaded from their own releases (see the README), not part of this repository
+OneSteinerTreeProblem
+OrderKVoronoiD
+*-linux-x86_64
+*-linux-x86_64-perf
+*.sha256
+
+# Python
+__pycache__/
+*.pyc
