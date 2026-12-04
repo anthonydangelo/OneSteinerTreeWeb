@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Copyright (c) 2026 Anthony D'Angelo
 # SPDX-License-Identifier: GPL-3.0-or-later (see LICENSE)
+# Written with Claude (Anthropic); see the README's Acknowledgements.
 """Tests for server.py. Usage: python3 test-server.py [PORT]
 Starts server.py (with short limits), runs the checks, stops it.
 Needs the v2.0 programs (release names or plain names) and an index.html,

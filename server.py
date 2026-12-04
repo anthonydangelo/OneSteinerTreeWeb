@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Copyright (c) 2026 Anthony D'Angelo
 # SPDX-License-Identifier: GPL-3.0-or-later (see LICENSE)
+# Written with Claude (Anthropic); see the README's Acknowledgements.
 """
 server.py: a small local web server for the One Steiner Tree / order-k Voronoi
 diagram web page.
